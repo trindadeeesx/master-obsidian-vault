@@ -1,0 +1,436 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "tag:\"backend\"",
+      "color": {
+        "a": 1,
+        "rgb": 947344
+      }
+    },
+    {
+      "query": "tag:\"frontend\"",
+      "color": {
+        "a": 1,
+        "rgb": 8141549
+      }
+    },
+    {
+      "query": "tag:\"seguranca\"",
+      "color": {
+        "a": 1,
+        "rgb": 15680580
+      }
+    },
+    {
+      "query": "tag:\"banco-de-dados\"",
+      "color": {
+        "a": 1,
+        "rgb": 1982639
+      }
+    },
+    {
+      "query": "tag:\"devops\"",
+      "color": {
+        "a": 1,
+        "rgb": 15357964
+      }
+    },
+    {
+      "query": "tag:\"infra\"",
+      "color": {
+        "a": 1,
+        "rgb": 4674921
+      }
+    },
+    {
+      "query": "tag:\"arquitetura-sw\"",
+      "color": {
+        "a": 1,
+        "rgb": 7153881
+      }
+    },
+    {
+      "query": "tag:\"fil-antigos\"",
+      "color": {
+        "a": 1,
+        "rgb": 14251782
+      }
+    },
+    {
+      "query": "tag:\"medievais\"",
+      "color": {
+        "a": 1,
+        "rgb": 9584654
+      }
+    },
+    {
+      "query": "tag:\"fil-modernos\"",
+      "color": {
+        "a": 1,
+        "rgb": 1920728
+      }
+    },
+    {
+      "query": "tag:\"fil-contemp\"",
+      "color": {
+        "a": 1,
+        "rgb": 1013358
+      }
+    },
+    {
+      "query": "tag:\"papas-santos\"",
+      "color": {
+        "a": 1,
+        "rgb": 16569165
+      }
+    },
+    {
+      "query": "tag:\"escritores\"",
+      "color": {
+        "a": 1,
+        "rgb": 12458077
+      }
+    },
+    {
+      "query": "tag:\"cientistas\"",
+      "color": {
+        "a": 1,
+        "rgb": 417606
+      }
+    },
+    {
+      "query": "tag:\"hist-antiga\"",
+      "color": {
+        "a": 1,
+        "rgb": 7877903
+      }
+    },
+    {
+      "query": "tag:\"hist-medieval\"",
+      "color": {
+        "a": 1,
+        "rgb": 10576391
+      }
+    },
+    {
+      "query": "tag:\"hist-moderna\"",
+      "color": {
+        "a": 1,
+        "rgb": 12730636
+      }
+    },
+    {
+      "query": "tag:\"hist-contemp\"",
+      "color": {
+        "a": 1,
+        "rgb": 889992
+      }
+    },
+    {
+      "query": "tag:\"hist-brasil\"",
+      "color": {
+        "a": 1,
+        "rgb": 1483594
+      }
+    },
+    {
+      "query": "tag:\"sacramentos\"",
+      "color": {
+        "a": 1,
+        "rgb": 5972406
+      }
+    },
+    {
+      "query": "tag:\"escatologia\"",
+      "color": {
+        "a": 1,
+        "rgb": 10033947
+      }
+    },
+    {
+      "query": "tag:\"dogmatica\"",
+      "color": {
+        "a": 1,
+        "rgb": 3223169
+      }
+    },
+    {
+      "query": "tag:\"moral-social\"",
+      "color": {
+        "a": 1,
+        "rgb": 1332013
+      }
+    },
+    {
+      "query": "tag:\"metafisica\"",
+      "color": {
+        "a": 1,
+        "rgb": 11817737
+      }
+    },
+    {
+      "query": "tag:\"etica\"",
+      "color": {
+        "a": 1,
+        "rgb": 1409085
+      }
+    },
+    {
+      "query": "tag:\"epistemologia\"",
+      "color": {
+        "a": 1,
+        "rgb": 223649
+      }
+    },
+    {
+      "query": "tag:\"lit-classica\"",
+      "color": {
+        "a": 1,
+        "rgb": 12024095
+      }
+    },
+    {
+      "query": "tag:\"lit-medieval\"",
+      "color": {
+        "a": 1,
+        "rgb": 8917815
+      }
+    },
+    {
+      "query": "tag:\"lit-inglesa\"",
+      "color": {
+        "a": 1,
+        "rgb": 1981023
+      }
+    },
+    {
+      "query": "tag:\"lit-russa\"",
+      "color": {
+        "a": 1,
+        "rgb": 8138002
+      }
+    },
+    {
+      "query": "tag:\"lit-luso-br\"",
+      "color": {
+        "a": 1,
+        "rgb": 1400437
+      }
+    },
+    {
+      "query": "tag:\"lit-crista\"",
+      "color": {
+        "a": 1,
+        "rgb": 7020968
+      }
+    },
+    {
+      "query": "tag:\"musica\"",
+      "color": {
+        "a": 1,
+        "rgb": 8591427
+      }
+    },
+    {
+      "query": "tag:\"arquitetura-arte\"",
+      "color": {
+        "a": 1,
+        "rgb": 7421714
+      }
+    },
+    {
+      "query": "tag:\"artes-visuais\"",
+      "color": {
+        "a": 1,
+        "rgb": 10295117
+      }
+    },
+    {
+      "query": "tag:\"cinema\"",
+      "color": {
+        "a": 1,
+        "rgb": 2696484
+      }
+    },
+    {
+      "query": "tag:\"artes-marciais\"",
+      "color": {
+        "a": 1,
+        "rgb": 413243
+      }
+    },
+    {
+      "query": "tag:\"matematica\"",
+      "color": {
+        "a": 1,
+        "rgb": 1981066
+      }
+    },
+    {
+      "query": "tag:\"fisica\"",
+      "color": {
+        "a": 1,
+        "rgb": 805486
+      }
+    },
+    {
+      "query": "tag:\"biologia\"",
+      "color": {
+        "a": 1,
+        "rgb": 1467700
+      }
+    },
+    {
+      "query": "tag:\"quimica\"",
+      "color": {
+        "a": 1,
+        "rgb": 4850766
+      }
+    },
+    {
+      "query": "tag:\"treino\"",
+      "color": {
+        "a": 1,
+        "rgb": 1722161
+      }
+    },
+    {
+      "query": "tag:\"nutricao\"",
+      "color": {
+        "a": 1,
+        "rgb": 3560212
+      }
+    },
+    {
+      "query": "tag:\"mental-espiritual\"",
+      "color": {
+        "a": 1,
+        "rgb": 1265226
+      }
+    },
+    {
+      "query": "tag:\"proj-web\"",
+      "color": {
+        "a": 1,
+        "rgb": 1982639
+      }
+    },
+    {
+      "query": "tag:\"proj-ia\"",
+      "color": {
+        "a": 1,
+        "rgb": 1841431
+      }
+    },
+    {
+      "query": "tag:\"proj-hobby\"",
+      "color": {
+        "a": 1,
+        "rgb": 8330525
+      }
+    },
+    {
+      "query": "tag:\"filosofia\"",
+      "color": {
+        "a": 1,
+        "rgb": 15254855
+      }
+    },
+    {
+      "query": "tag:\"teologia\"",
+      "color": {
+        "a": 1,
+        "rgb": 8490232
+      }
+    },
+    {
+      "query": "tag:\"tecnologia\"",
+      "color": {
+        "a": 1,
+        "rgb": 2282478
+      }
+    },
+    {
+      "query": "tag:\"historia\"",
+      "color": {
+        "a": 1,
+        "rgb": 16347926
+      }
+    },
+    {
+      "query": "tag:\"ciencias\"",
+      "color": {
+        "a": 1,
+        "rgb": 4906624
+      }
+    },
+    {
+      "query": "tag:\"literatura\"",
+      "color": {
+        "a": 1,
+        "rgb": 16020150
+      }
+    },
+    {
+      "query": "tag:\"artes\"",
+      "color": {
+        "a": 1,
+        "rgb": 10980346
+      }
+    },
+    {
+      "query": "tag:\"saude\"",
+      "color": {
+        "a": 1,
+        "rgb": 3462041
+      }
+    },
+    {
+      "query": "tag:\"projetos\"",
+      "color": {
+        "a": 1,
+        "rgb": 6333946
+      }
+    },
+    {
+      "query": "tag:\"pessoas\"",
+      "color": {
+        "a": 1,
+        "rgb": 16478597
+      }
+    },
+    {
+      "query": "tag:\"index\"",
+      "color": {
+        "a": 1,
+        "rgb": 16777215
+      }
+    },
+    {
+      "query": "tag:\"moc\"",
+      "color": {
+        "a": 1,
+        "rgb": 16739179
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0.5,
+  "nodeSizeMultiplier": 1.2,
+  "lineSizeMultiplier": 0.75,
+  "collapse-forces": false,
+  "centerStrength": 0.05,
+  "repelStrength": 17,
+  "linkStrength": 0.35,
+  "linkDistance": 200,
+  "scale": 0.0078125,
+  "close": false
+}

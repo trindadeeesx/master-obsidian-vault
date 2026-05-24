@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"448345b4750032e1","x":-46,"y":-54,"width":250,"height":60,"type":"text","text":"meiliycosmeticos.com\n"},
+		{"id":"821a1f6cfee58baa","x":-46,"y":120,"width":250,"height":60,"type":"text","text":"tela de login\n"}
+	],
+	"edges":[
+		{"id":"9d46e3275f25cb96","fromNode":"448345b4750032e1","fromSide":"bottom","toNode":"821a1f6cfee58baa","toSide":"top"}
+	]
+}
